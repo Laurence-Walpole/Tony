@@ -1,0 +1,39 @@
+{
+  "name": "tony.js",
+  "version": "1.0.0",
+  "description": "A lightweight, idiot-proof reactive framework with zero dependencies and clean async capabilities",
+  "main": "tony.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "reactive",
+    "signals",
+    "state-management",
+    "async",
+    "lightweight",
+    "zero-dependencies",
+    "framework",
+    "ui",
+    "computed",
+    "effects"
+  ],
+  "author": "Tony.js Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/tony.js"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/tony.js/issues"
+  },
+  "homepage": "https://github.com/yourusername/tony.js#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "files": [
+    "tony.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
